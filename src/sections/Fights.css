@@ -1,0 +1,90 @@
+.peleas{
+  padding:120px 20px;
+  text-align:center;
+  transition:0.4s;
+}
+
+
+
+.peleas-title{
+  font-size:42px;
+  margin-bottom:50px;
+  font-family:Georgia, serif;
+}
+
+
+
+.fight-card{
+  padding:35px;
+  border-radius:10px;
+  font-family:Georgia, serif;
+  transition:0.3s;
+}
+
+.fight-card h3{
+  margin-bottom:15px;
+  font-size:24px;
+}
+
+.fight-card p{
+  font-size:17px;
+  line-height:1.6;
+}
+
+
+.fight-card:hover{
+  transform:translateY(-8px);
+}
+
+
+
+.peleas.light{
+  background:#e5d3a5;
+}
+
+.peleas.light .fight-card{
+  background:#f4e4bc;
+  color:#3b2d14;
+  box-shadow:0 10px 20px rgba(0,0,0,0.25);
+}
+
+.peleas.light .peleas-title{
+  color:#3b2d14;
+}
+
+
+
+.peleas.dark{
+  background:#0f0f0f;
+}
+
+.peleas.dark .fight-card{
+  background:#1e1a13;
+  color:#e6dcc6;
+  box-shadow:0 10px 20px rgba(0,0,0,0.6);
+}
+
+.peleas.dark .peleas-title{
+  color:#e6dcc6;
+}
+
+.fight-card img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+  border-radius:8px;
+  margin-bottom:20px;
+}
+.fight-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
+  gap:40px;
+  max-width:1300px;
+  margin:auto;
+}
+.fight-card{
+  padding:40px;
+  border-radius:12px;
+  font-family:Georgia, serif;
+  transition:0.3s;
+}

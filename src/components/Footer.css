@@ -1,0 +1,90 @@
+.footer{
+  padding:60px 20px 20px 20px;
+  transition:0.3s;
+}
+
+.footer.light{
+  background:#e8dcc0;
+  color:#2c2c2c;
+}
+
+.footer.dark{
+  background:#121212;
+  color:#f5f1e6;
+}
+
+.footer-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:40px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.footer-logo h2{
+  margin-bottom:10px;
+}
+
+.footer-links{
+  display:flex;
+  flex-direction:column;
+}
+
+.footer-links a{
+  margin:5px 0;
+  text-decoration:none;
+  color:inherit;
+}
+
+.footer-links a:hover{
+  color:#c9a227;
+}
+
+.footer-info p{
+  margin:5px 0;
+}
+
+.footer-bottom{
+  margin-top:40px;
+  text-align:center;
+  font-size:0.9rem;
+  opacity:0.8;
+}
+.kyan{
+  margin-top:5px;
+  font-size:1rem;
+  opacity:0.6;
+}
+.kyan:hover{
+  opacity:1;
+  color:#c9a227;
+}
+.redes-sociales{
+  display:flex;
+  gap:15px;
+  margin-top:20px;
+}
+.redes-sociales a{
+  color:inherit;
+  font-size:1.5rem;
+  transition:0.3s;
+}
+.redes-sociales a:hover{
+  color:#c9a227;
+  transform:scale(1.2);
+}
+.footer-container .card{
+  background:rgba(255,255,255,0.1);
+  padding:20px;
+  border-radius:10px;
+  transition:0.3s;
+}
+.footer-container .card:hover{
+  background:rgba(255,255,255,0.2);
+  transform:translateY(-5px);
+}
+.redes-sociales svg{
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
