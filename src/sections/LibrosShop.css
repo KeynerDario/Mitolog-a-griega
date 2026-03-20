@@ -1,0 +1,421 @@
+.libros-shop {
+  padding: 60px 20px;
+  background: #e0cc8d;
+  color: #111;
+  transition: all 0.3s ease;
+}
+
+.libros-shop.dark {
+  background: #0f0f0f;
+  color: #e6dcc6;
+}
+
+.libros-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.libros-shop h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #3b2d14;
+  font-weight: 700;
+}
+
+.libros-shop.dark h2 {
+  color: #e6dcc6;
+}
+
+.libros-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #4d4019;
+  margin-bottom: 40px;
+}
+
+.libros-shop.dark .libros-subtitle {
+  color: #d4c6ac;
+}
+
+.libros-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.libros-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.libro-card {
+  background: #ddbe81;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #3b2d14;
+}
+
+.libros-shop.dark .libro-card {
+  background: #2a2418;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  color: #e6dcc6;
+}
+
+.libro-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.libros-shop.dark .libro-card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+}
+
+.libro-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  padding: 10px;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.libro-info {
+  padding: 15px;
+}
+
+.libro-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: #3b2d14;
+  font-weight: 600;
+}
+
+.libros-shop.dark .libro-info h3 {
+  color: #e6dcc6;
+}
+
+.libro-info .autor {
+  font-style: italic;
+  color: #5d4f2f;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.libros-shop.dark .libro-info .autor {
+  color: #c9b89a;
+}
+
+.libro-info .descripcion {
+  color: #4d4019;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.libros-shop.dark .libro-info .descripcion {
+  color: #d4c6ac;
+}
+
+.libro-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.libro-footer .precio {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #9c740f;
+}
+
+.btn-agregar {
+  padding: 8px 15px;
+  background-color: #949490;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.btn-agregar:hover {
+  background-color: #e6c200;
+  color: #222;
+}
+
+.carrito-section {
+  width: 280px;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.btn-carrito-toggle {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: #949490;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 0;
+}
+
+.btn-carrito-toggle:hover {
+  background-color: #e6c200;
+  color: #222;
+  transform: scale(1.05);
+}
+
+.libros-shop.dark .btn-carrito-toggle {
+  background-color: #444;
+  color: #f4e4bc;
+}
+
+.libros-shop.dark .btn-carrito-toggle:hover {
+  background-color: #666;
+}
+
+.carrito-panel {
+  background: #ddbe81;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  max-height: 380px;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.3s ease;
+  color: #3b2d14;
+}
+
+.libros-shop.dark .carrito-panel {
+  background: #2a2418;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  color: #e6dcc6;
+}
+
+.carrito-panel h3 {
+  margin-bottom: 15px;
+  color: #3b2d14;
+  border-bottom: 2px solid #8b7d5f;
+  padding-bottom: 10px;
+}
+
+.libros-shop.dark .carrito-panel h3 {
+  color: #e6dcc6;
+  border-bottom-color: #5d5244;
+}
+
+.carrito-vacio {
+  text-align: center;
+  color: #5d4f2f;
+  padding: 20px;
+}
+
+.libros-shop.dark .carrito-vacio {
+  color: #9b8f7a;
+}
+
+.carrito-items {
+  max-height: 250px;
+  overflow-y: auto;
+  margin-bottom: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: #8b7d5f #f0e4c9;
+}
+
+.carrito-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  border-bottom: 1px solid #79684a;
+  background: #f0e4c9;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.item-header {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.item-imagen {
+  width: 50px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.libros-shop.dark .carrito-item {
+  border-bottom-color: #444;
+  background: #1a1810;
+}
+
+.item-info h4 {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #3b2d14;
+}
+
+.libros-shop.dark .item-info h4 {
+  color: #e6dcc6;
+}
+
+.item-price {
+  margin: 5px 0 0 0;
+  color: #86753c;
+  font-weight: 600;
+}
+
+.item-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.btn-control {
+  padding: 4px 10px;
+  background-color: #756742;
+  color: #222;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-control:hover {
+  background-color: #949490;
+  color: white;
+}
+
+.cantidad {
+  min-width: 25px;
+  text-align: center;
+  font-weight: 600;
+  color: #3b2d14;
+}
+
+.libros-shop.dark .cantidad {
+  color: #e6dcc6;
+}
+
+.btn-eliminar {
+  padding: 4px 10px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.btn-eliminar:hover {
+  background-color: #ff5252;
+}
+
+.item-subtotal {
+  text-align: right;
+  font-weight: 600;
+  color: #3b2d14;
+  font-size: 1.05rem;
+}
+
+.libros-shop.dark .item-subtotal {
+  color: #e6dcc6;
+}
+
+.carrito-total {
+  background: linear-gradient(135deg, #927d05 0%, #977f03 100%);
+  color: #222;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.carrito-total h4 {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+}
+
+.btn-comprar {
+  width: 100%;
+  padding: 10px;
+  background-color: #949490;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-comprar:hover {
+  background-color: #222;
+  transform: scale(1.02);
+}
+
+@media (max-width: 1024px) {
+  .libros-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+
+  .carrito-section {
+    width: 260px;
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .libros-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+
+  .libros-shop h2 {
+    font-size: 1.8rem;
+  }
+
+  .carrito-section {
+    width: 240px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .carrito-panel {
+    max-height: 300px;
+  }
+
+  .carrito-items {
+    max-height: 150px;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -5,7 +5,7 @@
 }
 
 .comentarios.light{
-  background:#f4e4bc;
+  background:#c2a74b;
   color:#2c2c2c;
 }
 
@@ -39,8 +39,8 @@
   padding:10px;
   border:none;
   border-radius:6px;
-  background:#c9a227;
-  color:white;
+  background:#8b7a4d;
+  color:#f5f1e6;
   cursor:pointer;
 }
 
@@ -77,5 +77,5 @@
 .rating{
   font-weight:bold;
   margin:5px 0 10px 0;
-  color:#c9a227;
+  color:#8b7a4d;
 }

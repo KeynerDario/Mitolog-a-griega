@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import "./Comentarios.css";
 
 function Comentarios({ darkMode }) {
 
@@ -34,61 +33,85 @@ function Comentarios({ darkMode }) {
   return (
     <section
       id="comentarios"
-      className={`comentarios ${darkMode ? "dark" : "light"}`}
+      className={`
+        py-20 px-5 text-center transition-all duration-300
+        ${darkMode 
+          ? "bg-[#1c1c1c] text-[#f4e4bc]" 
+          : "bg-[#f4e4bc] text-[#2c2c2c]"}
+      `}
     >
 
-      <h2>Comentarios de los Visitantes</h2>
+      <h2 className="text-2xl font-bold">
+        Comentarios de los Visitantes
+      </h2>
 
-      <form onSubmit={enviarComentario} className="comentario-form">
+      <form 
+        onSubmit={enviarComentario} 
+        className="flex flex-col max-w-[500px] mx-auto my-8 gap-4"
+      >
 
         <input
           type="text"
           placeholder="Tu nombre"
           value={nombre}
           onChange={(e) => setNombre(e.target.value)}
+          className="p-2 rounded-md text-black bg-white"
         />
 
         <textarea
           placeholder="Escribe tu comentario sobre la página..."
           value={mensaje}
           onChange={(e) => setMensaje(e.target.value)}
+          className="p-2 rounded-md text-black min-h-[100px] resize-none bg-white"
         />
 
-        <label>Calificación (1 - 10)</label>
+        <label className="font-bold">
+          Calificación (1 - 10)
+        </label>
+
         <input
           type="number"
           min="1"
           max="10"
           value={rating}
           onChange={(e) => setRating(e.target.value)}
+          className="p-2 rounded-md text-black bg-white"
         />
 
-        <button type="submit">Publicar</button>
+        <button
+          type="submit"
+          className="p-2 rounded-md bg-[#c9a227] text-white cursor-pointer hover:opacity-90"
+        >
+          Publicar
+        </button>
 
       </form>
 
-      <div className="lista-comentarios">
+      <div className="max-w-[800px] mx-auto my-10 flex flex-col gap-5">
 
         {comentarios.length === 0 && (
-          <p className="sin-comentarios">
+          <p className="opacity-70">
             Aún no hay comentarios. ¡Sé el primero!
           </p>
         )}
 
         {comentarios.map((c, index) => (
-          <div key={index} className="comentario-card">
+          <div 
+            key={index} 
+            className="p-5 rounded-xl bg-white/10"
+          >
 
-            <h4>{c.nombre}</h4>
+            <h4 className="font-bold">{c.nombre}</h4>
 
-            <p className="rating">
+            <p className="font-bold my-2 text-[#c9a227]">
               ⭐ Calificación: {c.rating}/10
             </p>
 
             <p>{c.mensaje}</p>
 
             <button
-              className="delete-btn"
               onClick={() => eliminarComentario(index)}
+              className="mt-2 px-3 py-1 rounded bg-[#b22222] text-white hover:bg-[#8b0000]"
             >
               Eliminar
             </button>

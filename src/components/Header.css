@@ -3,12 +3,12 @@
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
-  background-color: #949490;
+  background-color: #f4e4bc;
   transition: background-color 0.3s, color 0.3s;
   position: sticky;
   top: 0;
   z-index: 100;
-  color: #f4e4bc;
+  color: #3b2d14;
   flex-wrap: wrap;
 }
 
@@ -17,7 +17,7 @@
 }
 
 .clickable-title:hover {
-  color: #ffd700;
+  color: #5d4e2a;
 }
 
 .nav {
@@ -34,7 +34,7 @@
 }
 
 .nav a:hover {
-  color: #ffd700;
+  color: #5d4e2a;
 }
 
 .mode-toggle {
